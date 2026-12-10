@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIconFile</key><string>Readback.icns</string>
+<key>CFBundleExecutable</key><string>Readback</string>
+<key>CFBundleIdentifier</key><string>personal.readback.reader</string>
+<key>CFBundleName</key><string>Readback</string>
+<key>CFBundleDisplayName</key><string>Readback</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleShortVersionString</key><string>0.4</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSUIElement</key><true/>
+<key>NSServices</key><array><dict><key>NSMenuItem</key><dict><key>default</key><string>Read with Readback</string></dict><key>NSMessage</key><string>readSelection</string><key>NSPortName</key><string>Readback</string><key>NSSendTypes</key><array><string>public.utf8-plain-text</string></array></dict></array>
+</dict></plist>
